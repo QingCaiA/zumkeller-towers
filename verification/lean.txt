@@ -1,0 +1,1034 @@
+$ lean --version
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+exit 0
+$ lake --version
+Lake version 5.0.0-6caaee8 (Lean version 4.19.0)
+exit 0
+mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b
+plausible 77e08eddc486491d7b9e470926b3dbe50319451a
+LeanSearchClient 25078369972d295301f5a1e53c3e5850cf6d9d4c
+importGraph e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b
+proofwidgets c4919189477c3221e6a204008998b0d724f49904
+aesop 5d50b08dedd7d69b3d9b3176e0d58a23af228884
+Qq fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02
+batteries f5d04a9c4973d401c8c92500711518f7c656f034
+Cli 02dbd02bc00ec4916e99b04b2245b30200e200d0
+93 public theorem statements covered
+33073b7656352def0625f1d44ae3871d024b5bb2990dcd0b0127057a2943445e ZTower.lean
+4b1f86651da2307bf5df8d964469543185f73c0e008e2b1e0c482900b77d5db8 ZTower/Basic.lean
+a16927ed9a7fc607fadcb7e7f0709fac6d1250f92e356752f45cf9a717ca4fa7 ZTower/Blocks.lean
+f84621224582271a0e562dd327e7213a4c7795d0fde04ff54c326aa5b22a3390 ZTower/Carries.lean
+3ba4d709da4896e22b89a322dd08921d5cf240b1c670e9eaf6131235e9783fe1 ZTower/Center.lean
+a12a4e9cba865f9fd9194daa10824e95f29edc5872e51f15edf72df6932dad40 ZTower/Checker.lean
+95d7acde82c9a42781dbc1f9268fd48502dabbee6f75ed3bdf2cb824b9c17a9d ZTower/Coreful.lean
+2662037843452ed486b15546a015d149ba2ef473e10ef16329834299aa47c4a5 ZTower/Defect.lean
+a93bc1a4be77e921d1d49617f27c3062c94f0cfa2e4c95bee230c11b28af0c4b ZTower/Delays.lean
+fe24fdfcd3afbf44c99fe4852be26ead04e2a19719b32760045aeb720c31954b ZTower/FiveSeven.lean
+1a7a2e7b49d3e02be53bfb881c130fc3723e3a36e0e5bb01ce8462d8905a5580 ZTower/Prefix.lean
+0053dcf3b557198dd17e422ac7a1bc32922b299b719fc345ae688e55fd5d180c ZTower/PrimeLimit.lean
+d42d7b522de4117d976a51b4868c7e5d704cab855f4efc8c419406fe5a2e283b ZTower/Primes.lean
+20313029d93f6fc593b88049228ac3345251c1d3c653a952aa1e018c4732a9f1 ZTower/Reduction.lean
+66da8c0f5ad170fed0fb3d3edaedc99f47123aef6804b648b83dfb760fca86b4 ZTower/Signs.lean
+6414cfe195e4f4b29a08752623ec83c9fb6c9223c515badd5ed67f8899ffc0a8 ZTower/Spectrum.lean
+8e9fed8d27ef64ec2eb98db60a31f74c8ba1a3476489cba0d99a2a831b6b36ec ZTower/Transfer.lean
+e08e8190c19a45bfb4d5caa220f82102eb10e49f8ef19b7aa6d48bad50ad08c9 ZTower/Walk.lean
+ed8a35d77a711d6ab9bd2d7484d0f0914862fbc1257dec9ccfca4343f0e6af6a ZTower/Window.lean
+60bc13c21dd241a1e06c46b2cb893df5a27c755de49eaa3a5ef0dcfc2fe45a20 Audit.lean
+3b0c302fea498f48236836ae1dc659bab27b214ce09ad3c902fcd26c04cff80a Replay.lean
+46e5416ea2f04d21683f4203b7509801353b0a925b782a306c1ab3d16d0bf2ee verify.py
+bb024058d18c1f3a55c0e453fb949691aea563e84791e79bc38377c381574b23 lakefile.toml
+55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea lean-toolchain
+1f86eb04a68ad8b9fe585c1bc4076d0a229412315cbd95cef5346906a31cbce8 lake-manifest.json
+Source checks passed. SHA-256 above uses LF.
+$ lean -DwarningAsError=true -o <fresh>/ZTower/Basic.olean ZTower/Basic.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/ZTower/Walk.olean ZTower/Walk.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/ZTower/Blocks.olean ZTower/Blocks.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/ZTower/Prefix.olean ZTower/Prefix.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/ZTower/Signs.olean ZTower/Signs.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/ZTower/Transfer.olean ZTower/Transfer.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/ZTower/Carries.olean ZTower/Carries.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/ZTower/Coreful.olean ZTower/Coreful.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/ZTower/Delays.olean ZTower/Delays.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/ZTower/Primes.olean ZTower/Primes.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/ZTower/Window.olean ZTower/Window.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/ZTower/Center.olean ZTower/Center.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/ZTower/Defect.olean ZTower/Defect.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/ZTower/PrimeLimit.olean ZTower/PrimeLimit.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/ZTower/Spectrum.olean ZTower/Spectrum.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/ZTower/FiveSeven.olean ZTower/FiveSeven.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/ZTower/Reduction.olean ZTower/Reduction.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/ZTower/Checker.olean ZTower/Checker.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/ZTower.olean ZTower.lean
+exit 0
+$ lean -DwarningAsError=true Audit.lean
+def ZTower.total : Finset ℕ → ℕ :=
+fun s => ∑ x ∈ s, x
+def ZTower.Diff : Finset ℕ → ℤ → Prop :=
+fun s z => ∃ t ⊆ s, ↑(ZTower.total s) - 2 * ↑(ZTower.total t) = z
+def ZTower.layer : Bool → ℕ → Finset ℕ :=
+fun b m => if b = true then m.properDivisors else m.divisors
+def ZTower.Zum : ℕ → Prop :=
+fun m => ZTower.Diff m.divisors 0
+def ZTower.Half : ℕ → Prop :=
+fun m => ZTower.Diff m.properDivisors 0
+ZTower.total_def : ∀ (s : Finset ℕ), ZTower.total s = ∑ x ∈ s, x
+'ZTower.total_def' depends on axioms: [propext, Quot.sound]
+ZTower.layer_def : ∀ (b : Bool) (m : ℕ), ZTower.layer b m = if b = true then m.properDivisors else m.divisors
+'ZTower.layer_def' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.layer_split : ∀ {m p : ℕ},
+  0 < m →
+    Nat.Prime p →
+      ∀ (b : Bool) (k : ℕ),
+        ZTower.layer b (m * p ^ (k + 1)) = m.divisors ∪ Finset.image (fun x => p * x) (ZTower.layer b (m * p ^ k))
+'ZTower.layer_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.blocks_disjoint : ∀ {m p : ℕ}, ¬p ∣ m → ∀ (s : Finset ℕ), Disjoint m.divisors (Finset.image (fun x => p * x) s)
+'ZTower.blocks_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.blocks_total : ∀ {p : ℕ},
+  0 < p →
+    ∀ {s t : Finset ℕ},
+      Disjoint s (Finset.image (fun x => p * x) t) →
+        ZTower.total (s ∪ Finset.image (fun x => p * x) t) = ZTower.total s + p * ZTower.total t
+'ZTower.blocks_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.diff_blocks : ∀ {p : ℕ},
+  0 < p →
+    ∀ {s t : Finset ℕ},
+      Disjoint s (Finset.image (fun x => p * x) t) →
+        ∀ (z : ℤ),
+          ZTower.Diff (s ∪ Finset.image (fun x => p * x) t) z ↔
+            ∃ x y, ZTower.Diff s x ∧ ZTower.Diff t y ∧ z = x + ↑p * y
+'ZTower.diff_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.diff_step : ∀ {m p : ℕ},
+  0 < m →
+    Nat.Prime p →
+      ¬p ∣ m →
+        ∀ (b : Bool) (k : ℕ) (z : ℤ),
+          ZTower.Diff (ZTower.layer b (m * p ^ (k + 1))) z ↔
+            ∃ x y, ZTower.Diff m.divisors x ∧ ZTower.Diff (ZTower.layer b (m * p ^ k)) y ∧ z = x + ↑p * y
+'ZTower.diff_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ZTower.scale : ℕ → ℕ :=
+fun m => if Even (ZTower.total m.divisors) then 2 else 1
+def ZTower.weight : ℕ → ℕ :=
+fun m => ZTower.total m.divisors / ZTower.scale m
+def ZTower.states : ℕ → ℕ → ℕ :=
+fun m p => (ZTower.weight m - 1) / (p - 1) + 1
+@[reducible] def ZTower.State : ℕ → ℕ → Type :=
+fun m p => Fin (ZTower.states m p)
+ZTower.scale_pos : ∀ (m : ℕ), 0 < ZTower.scale m
+'ZTower.scale_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZTower.scale_weight : ∀ (m : ℕ), ZTower.scale m * ZTower.weight m = ZTower.total m.divisors
+'ZTower.scale_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.weight_pos : ∀ {m : ℕ}, 0 < m → 0 < ZTower.weight m
+'ZTower.weight_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.state_bound : ∀ {m : ℕ}, 0 < m → ∀ (p : ℕ), ZTower.states m p ≤ ZTower.weight m
+'ZTower.state_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.one_state : ∀ {m p : ℕ}, ZTower.weight m < p → ZTower.states m p = 1
+'ZTower.one_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ZTower.start : (m p : ℕ) → ZTower.State m p :=
+fun m p => ⟨0, ⋯⟩
+def ZTower.value : {m p : ℕ} → ZTower.State m p → ℤ :=
+fun {m p} a => ↑(ZTower.scale m * ↑a)
+def ZTower.Edge : {m p : ℕ} → ZTower.State m p → ZTower.State m p → Prop :=
+fun {m p} a b =>
+  ZTower.Diff m.divisors (ZTower.value a - ↑p * ZTower.value b) ∨
+    ZTower.Diff m.divisors (ZTower.value a + ↑p * ZTower.value b)
+ZTower.value_start : ∀ (m p : ℕ), ZTower.value (ZTower.start m p) = 0
+'ZTower.value_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.folded_step : ∀ {m p : ℕ},
+  0 < m →
+    Nat.Prime p →
+      Odd p →
+        ¬p ∣ m →
+          ∀ (b : Bool) (k : ℕ) (a : ZTower.State m p),
+            ZTower.Diff (ZTower.layer b (m * p ^ (k + 1))) (ZTower.value a) ↔
+              ∃ c, ZTower.Edge a c ∧ ZTower.Diff (ZTower.layer b (m * p ^ k)) (ZTower.value c)
+'ZTower.folded_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.carry_walk : ∀ {m p : ℕ},
+  0 < m →
+    Nat.Prime p →
+      Odd p →
+        ¬p ∣ m →
+          ∀ (b : Bool) (k : ℕ) (a : ZTower.State m p),
+            ZTower.Diff (ZTower.layer b (m * p ^ k)) (ZTower.value a) ↔
+              ∃ c, ZTower.Walk ZTower.Edge a c k ∧ ZTower.Diff (ZTower.layer b m) (ZTower.value c)
+'ZTower.carry_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.balance_walk : ∀ {m p : ℕ},
+  0 < m →
+    Nat.Prime p →
+      Odd p →
+        ¬p ∣ m →
+          ∀ (b : Bool) (k : ℕ),
+            ZTower.Diff (ZTower.layer b (m * p ^ k)) 0 ↔
+              ∃ c, ZTower.Walk ZTower.Edge (ZTower.start m p) c k ∧ ZTower.Diff (ZTower.layer b m) (ZTower.value c)
+'ZTower.balance_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ZTower.Realized : ℕ → ℕ → Prop :=
+fun m y => ∃ s ⊆ m.divisors, ZTower.total s = y
+@ZTower.central_criterion : ∀ {m p : ℕ},
+  0 < m →
+    Even m →
+      ZTower.Diff m.properDivisors ↑(ZTower.total m.divisors % 2) →
+        Nat.Prime p →
+          ¬p ∣ m →
+            (Odd (ZTower.total m.divisors) → 3 * p - 3 < ZTower.total m.divisors → ZTower.Diff m.divisors ↑p) →
+              ∀ (k : ℕ),
+                let ok := Even (ZTower.total m.divisors) ∨ Odd k ∧ ZTower.Diff m.divisors ↑p;
+                (ZTower.Zum (m * p ^ k) ↔ ok) ∧ (ZTower.Half (m * p ^ k) ↔ ok)
+'ZTower.central_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.interval_criterion : ∀ {m p t : ℕ},
+  0 < m →
+    Even m →
+      2 * t + m ≤ ZTower.total m.divisors →
+        ZTower.total m.divisors < 3 * m →
+          (∀ (y : ℕ), t ≤ y → 2 * y ≤ ZTower.total m.divisors → ZTower.Realized m y) →
+            Nat.Prime p →
+              ¬p ∣ m →
+                ∀ (k : ℕ),
+                  let ok := Even (ZTower.total m.divisors) ∨ Odd k ∧ ZTower.Diff m.divisors ↑p;
+                  (ZTower.Zum (m * p ^ k) ↔ ok) ∧ (ZTower.Half (m * p ^ k) ↔ ok)
+'ZTower.interval_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.single_hole : ∀ {m p h : ℕ},
+  0 < m →
+    Even m →
+      2 * (h + 1) + m ≤ ZTower.total m.divisors →
+        ZTower.total m.divisors < 3 * m →
+          (∀ (y : ℕ), 2 * y ≤ ZTower.total m.divisors → (ZTower.Realized m y ↔ y ≠ h)) →
+            Nat.Prime p →
+              ¬p ∣ m →
+                ∀ (k : ℕ),
+                  let ok :=
+                    Even (ZTower.total m.divisors) ∨
+                      Odd k ∧ p ≤ ZTower.total m.divisors ∧ p + 2 * h ≠ ZTower.total m.divisors;
+                  (ZTower.Zum (m * p ^ k) ↔ ok) ∧ (ZTower.Half (m * p ^ k) ↔ ok)
+'ZTower.single_hole' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ZTower.excesses : Finset ℕ → Finset ℤ :=
+fun s => Finset.image (fun t => ↑(ZTower.total s) - 2 * ↑(ZTower.total t)) s.powerset
+@ZTower.mem_excesses : ∀ {s : Finset ℕ} {z : ℤ}, z ∈ ZTower.excesses s ↔ ZTower.Diff s z
+'ZTower.mem_excesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ZTower.back : {m p : ℕ} → Finset ℤ → Finset (ZTower.State m p) → Finset (ZTower.State m p) :=
+fun {m p} D s => {a | ∃ c ∈ s, ZTower.value a - ↑p * ZTower.value c ∈ D ∨ ZTower.value a + ↑p * ZTower.value c ∈ D}
+def ZTower.accepting : Bool → (m p : ℕ) → ℕ → Finset (ZTower.State m p) :=
+fun b m p =>
+  Nat.rec {a | ZTower.value a ∈ ZTower.excesses (ZTower.layer b m)} fun x => ZTower.back (ZTower.excesses m.divisors)
+@ZTower.accepting_spec : ∀ {m p : ℕ},
+  0 < m →
+    Even m →
+      Nat.Prime p →
+        ¬p ∣ m →
+          ∀ (b : Bool) (k : ℕ) (a : ZTower.State m p),
+            a ∈ ZTower.accepting b m p k ↔ ZTower.Diff (ZTower.layer b (m * p ^ k)) (ZTower.value a)
+'ZTower.accepting_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ZTower.checkPrime : ℕ → ℕ → Bool :=
+fun m p =>
+  (List.range (ZTower.states m p ^ 2)).all fun k =>
+    decide (ZTower.start m p ∈ ZTower.accepting false m p k → ZTower.start m p ∈ ZTower.accepting true m p k)
+@ZTower.checkPrime_correct : ∀ {m p : ℕ},
+  0 < m →
+    Even m →
+      Nat.Prime p →
+        ¬p ∣ m → (ZTower.checkPrime m p = true ↔ ∀ (k : ℕ), ZTower.Zum (m * p ^ k) → ZTower.Half (m * p ^ k))
+'ZTower.checkPrime_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ZTower.checkBase : ℕ → Bool :=
+fun m =>
+  decide (0 ∈ ZTower.excesses m.divisors → 0 ∈ ZTower.excesses m.properDivisors) &&
+    (List.range (ZTower.weight m + 1)).all fun p => decide (Nat.Prime p → ¬p ∣ m → ZTower.checkPrime m p = true)
+@ZTower.checkBase_correct : ∀ {m : ℕ},
+  0 < m →
+    Even m →
+      (ZTower.checkBase m = true ↔
+        ∀ (p : ℕ), Nat.Prime p → ¬p ∣ m → ∀ (k : ℕ), ZTower.Zum (m * p ^ k) → ZTower.Half (m * p ^ k))
+'ZTower.checkBase_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ZTower.Coreful.core : ℕ → Finset ℕ :=
+fun n => {d ∈ n.divisors | d.primeFactors = n.primeFactors}
+def ZTower.Coreful.proper : ℕ → Finset ℕ :=
+fun n => {d ∈ n.properDivisors | d.primeFactors = n.primeFactors}
+def ZTower.Coreful.splitEqual : Finset ℕ → Prop :=
+fun s => ∃ t ⊆ s, 0 < ZTower.total t ∧ ZTower.total t = ZTower.total (s \ t)
+def ZTower.Coreful.Z : ℕ → Prop :=
+fun n => ZTower.Coreful.splitEqual (ZTower.Coreful.core n)
+def ZTower.Coreful.H : ℕ → Prop :=
+fun n => ZTower.Coreful.splitEqual (ZTower.Coreful.proper n)
+def ZTower.Coreful.rad : ℕ → ℕ :=
+fun n => ∏ p ∈ n.primeFactors, p
+def ZTower.Coreful.quotient : ℕ → ℕ :=
+fun n => n / ZTower.Coreful.rad n
+@ZTower.Coreful.full_iff : ∀ {n : ℕ}, 0 < n → (ZTower.Coreful.Z n ↔ ZTower.Zum (ZTower.Coreful.quotient n))
+'ZTower.Coreful.full_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.Coreful.proper_iff : ∀ {n : ℕ},
+  0 < n → (ZTower.Coreful.H n ↔ 1 < ZTower.Coreful.quotient n ∧ ZTower.Half (ZTower.Coreful.quotient n))
+'ZTower.Coreful.proper_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.Coreful.odd_exclusion : ∀ {n : ℕ},
+  0 < n → Odd (ZTower.Coreful.quotient n) → ¬(ZTower.Coreful.Z n ∧ ZTower.Coreful.H n)
+'ZTower.Coreful.odd_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.Coreful.fresh_prime : ∀ {n p : ℕ},
+  0 < n →
+    Nat.Prime p →
+      ¬p ∣ n → (ZTower.Coreful.Z (n * p) ↔ ZTower.Coreful.Z n) ∧ (ZTower.Coreful.H (n * p) ↔ ZTower.Coreful.H n)
+'ZTower.Coreful.fresh_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZTower.Coreful.full_only : ZTower.Coreful.Z 99225 ∧ ¬ZTower.Coreful.H 99225
+'ZTower.Coreful.full_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZTower.Coreful.proper_only : ZTower.Coreful.H 3375 ∧ ¬ZTower.Coreful.Z 3375
+'ZTower.Coreful.proper_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZTower.Coreful.even_examples : (ZTower.Coreful.Z 198450 ∧ ¬ZTower.Coreful.H 198450) ∧
+  ZTower.Coreful.H 6750 ∧ ¬ZTower.Coreful.Z 6750
+'ZTower.Coreful.even_examples' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZTower.Coreful.even_unbounded : ∀ (B : ℕ),
+  (∃ n > B, Even n ∧ ZTower.Coreful.Z n ∧ ¬ZTower.Coreful.H n) ∧
+    ∃ n > B, Even n ∧ ZTower.Coreful.H n ∧ ¬ZTower.Coreful.Z n
+'ZTower.Coreful.even_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZTower.Coreful.refutation : ¬∀ (n : ℕ), 0 < n → (ZTower.Coreful.Z n ↔ ZTower.Coreful.H n)
+'ZTower.Coreful.refutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.Coreful.quotient_even : ∀ {n : ℕ}, 0 < n → (Even (ZTower.Coreful.quotient n) ↔ 4 ∣ n)
+'ZTower.Coreful.quotient_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZTower.Coreful.clark_iff : (∀ (n : ℕ), 0 < n → 4 ∣ n → (ZTower.Coreful.Z n ↔ ZTower.Coreful.H n)) ↔
+  ∀ (m : ℕ), 0 < m → Even m → ZTower.Zum m → ZTower.Half m
+'ZTower.Coreful.clark_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.defect_raises_bound : ∀ {a b l : ℕ} {z : ℤ},
+  0 < a →
+    Even a →
+      0 < b →
+        ZTower.Raises a l →
+          ZTower.Diff (a * b).divisors z →
+            ¬ZTower.Diff (a * b).properDivisors z → 2 * b * (a + l) ≤ ZTower.total (a * b).divisors + z.natAbs
+'ZTower.defect_raises_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.practical_defect_bound : ∀ {a b : ℕ} {z : ℤ},
+  0 < a →
+    Even a →
+      0 < b →
+        ZTower.QuasiPractical a →
+          ZTower.Diff (a * b).divisors z →
+            ¬ZTower.Diff (a * b).properDivisors z →
+              b * (2 * ZTower.total a.divisors - a + 2) ≤ ZTower.total (a * b).divisors + z.natAbs
+'ZTower.practical_defect_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.tower_defect_bound : ∀ {a b p k : ℕ},
+  0 < a →
+    Even a →
+      0 < b →
+        ZTower.QuasiPractical a →
+          Nat.Prime p →
+            ¬p ∣ a * b →
+              ZTower.Zum (a * b * p ^ k) →
+                ¬ZTower.Half (a * b * p ^ k) →
+                  b * (2 * ZTower.total a.divisors - a + 2) ≤
+                    ZTower.total (a * b).divisors + ZTower.scale (a * b) * (ZTower.states (a * b) p - 1)
+'ZTower.tower_defect_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.window_defect_bound : ∀ {a b p k : ℕ},
+  0 < a →
+    Even a →
+      0 < b →
+        ZTower.QuasiPractical a →
+          Nat.Prime p →
+            ¬p ∣ a * b →
+              Odd (ZTower.total (a * b).divisors) →
+                ZTower.total (a * b).divisors ≤ 3 * p - 3 →
+                  ZTower.Zum (a * b * p ^ k) →
+                    ¬ZTower.Half (a * b * p ^ k) →
+                      b * (2 * ZTower.total a.divisors - a + 2) ≤ ZTower.total (a * b).divisors + 1
+'ZTower.window_defect_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.delay_family : ∀ {q : ℕ},
+  Nat.Prime q →
+    3 < q →
+      ∀ (k : ℕ),
+        (ZTower.Zum (2 * q * 3 ^ k) ↔ Odd k ∨ 2 * q + 3 ≤ 3 ^ (k + 2)) ∧
+          (ZTower.Half (2 * q * 3 ^ k) ↔ Odd k ∨ 2 * q + 3 ≤ 3 ^ (k + 2))
+'ZTower.delay_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZTower.delay_unbounded : ∀ (B : ℕ),
+  ∃ q,
+    Nat.Prime q ∧
+      3 < q ∧
+        (∀ k ≤ B, (ZTower.Zum (2 * q * 3 ^ k) ↔ Odd k) ∧ (ZTower.Half (2 * q * 3 ^ k) ↔ Odd k)) ∧
+          ∃ K > B, ∀ k ≥ K, ZTower.Zum (2 * q * 3 ^ k) ∧ ZTower.Half (2 * q * 3 ^ k)
+'ZTower.delay_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ZTower.FiveSeven.TwoHoles : Finset ℕ → Prop :=
+fun s => ∀ (y : ℕ), (∃ t ⊆ s, ZTower.total t = y) ↔ y ≤ ZTower.total s ∧ y ≠ 4 ∧ y + 4 ≠ ZTower.total s
+def ZTower.FiveSeven.base : ℕ → ℕ → ℕ :=
+fun a b => 2 * 5 ^ (a + 1) * 7 ^ (b + 1)
+ZTower.FiveSeven.spectrum : ∀ (a b : ℕ),
+  ZTower.FiveSeven.TwoHoles (ZTower.FiveSeven.base a b).properDivisors ∧
+    ZTower.FiveSeven.TwoHoles (ZTower.FiveSeven.base a b).divisors
+'ZTower.FiveSeven.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZTower.FiveSeven.odd_sum : ∀ (a b : ℕ), Odd (ZTower.total (ZTower.FiveSeven.base a b).divisors) ↔ Odd a ∧ Odd b
+'ZTower.FiveSeven.odd_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZTower.FiveSeven.tower : ∀ (a b k : ℕ) {p : ℕ},
+  Nat.Prime p →
+    ¬p ∣ ZTower.FiveSeven.base a b →
+      let m := ZTower.FiveSeven.base a b;
+      let ok := Even (ZTower.total m.divisors) ∨ Odd k ∧ p ≤ ZTower.total m.divisors ∧ p + 8 ≠ ZTower.total m.divisors;
+      (ZTower.Zum (m * p ^ k) ↔ ok) ∧ (ZTower.Half (m * p ^ k) ↔ ok)
+'ZTower.FiveSeven.tower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZTower.FiveSeven.raises_iff : ∀ (a b l : ℕ),
+  let m := ZTower.FiveSeven.base a b;
+  ZTower.Raises m l ↔ l ≤ ZTower.total m.properDivisors - m / 2 - 4
+'ZTower.FiveSeven.raises_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZTower.FiveSeven.counter_bound : ∀ (a b : ℕ) {c : ℕ},
+  0 < c →
+    ZTower.Zum (ZTower.FiveSeven.base a b * c) →
+      ¬ZTower.Half (ZTower.FiveSeven.base a b * c) →
+        c * (2 * ZTower.total (ZTower.FiveSeven.base a b).divisors - ZTower.FiveSeven.base a b - 8) ≤
+          ZTower.total (ZTower.FiveSeven.base a b * c).divisors
+'ZTower.FiveSeven.counter_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZTower.FiveSeven.missing_prime : ∀ (k : ℕ),
+  Nat.Prime 133543 ∧
+    ¬133543 ∣ 61250 ∧
+      ZTower.total (Nat.divisors 61250) = 133551 ∧ ¬ZTower.Zum (61250 * 133543 ^ k) ∧ ¬ZTower.Half (61250 * 133543 ^ k)
+'ZTower.FiveSeven.missing_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ZTower.QuasiPractical : ℕ → Prop :=
+fun a => ∀ y ≤ ZTower.total a.properDivisors, ∃ s ⊆ a.properDivisors, ZTower.total s = y
+def ZTower.Raises : ℕ → ℕ → Prop :=
+fun a l => ∀ t ⊆ a.properDivisors, ZTower.total t < l → ∃ u ⊆ a.properDivisors, ZTower.total u = ZTower.total t + a / 2
+@ZTower.total_mono_sub : ∀ {s t : Finset ℕ}, s ⊆ t → ZTower.total s ≤ ZTower.total t
+'ZTower.total_mono_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.total_scale : ∀ {b : ℕ},
+  0 < b → ∀ (s : Finset ℕ), ZTower.total (Finset.image (fun x => b * x) s) = b * ZTower.total s
+'ZTower.total_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.total_proper_add : ∀ {a : ℕ}, 0 < a → ZTower.total a.properDivisors + a = ZTower.total a.divisors
+'ZTower.total_proper_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.raises_mul : ∀ {a b l : ℕ}, Even a → 0 < b → ZTower.Raises a l → ZTower.Raises (a * b) (b * l)
+'ZTower.raises_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.counter_bound_of_raises : ∀ {a b l : ℕ},
+  0 < a →
+    Even a →
+      0 < b →
+        ZTower.Raises a l → ZTower.Zum (a * b) → ¬ZTower.Half (a * b) → 2 * b * (a + l) ≤ ZTower.total (a * b).divisors
+'ZTower.counter_bound_of_raises' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.QuasiPractical.raises : ∀ {a : ℕ},
+  ZTower.QuasiPractical a → ZTower.Raises a (ZTower.total a.properDivisors + 1 - a / 2)
+'ZTower.QuasiPractical.raises' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.practical_divisor_bound : ∀ {a b : ℕ},
+  0 < a →
+    Even a →
+      0 < b →
+        ZTower.QuasiPractical a →
+          ZTower.Zum (a * b) →
+            ¬ZTower.Half (a * b) → b * (2 * ZTower.total a.divisors - a + 2) ≤ ZTower.total (a * b).divisors
+'ZTower.practical_divisor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.sigma_square_bound : ∀ {a b k : ℕ},
+  0 < a →
+    0 < b →
+      (∀ (q : ℕ), Nat.Prime q → q ∣ b → k + 2 ≤ q) →
+        k * ZTower.total (a * b).divisors ^ 2 ≤ (k + 2 * b.primeFactors.card) * (b * ZTower.total a.divisors) ^ 2
+'ZTower.sigma_square_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.practical_prime_limit : ∀ {a b : ℕ},
+  0 < a →
+    Even a →
+      0 < b →
+        ZTower.QuasiPractical a →
+          ZTower.Zum (a * b) → ¬ZTower.Half (a * b) → 5 * (b.minFac - 2) < 8 * b.primeFactors.card
+'ZTower.practical_prime_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.QuasiPractical.sigma_lower : ∀ {a : ℕ},
+  ZTower.QuasiPractical a → 0 < a → Even a → 2 * a ≤ ZTower.total a.divisors + 1
+'ZTower.QuasiPractical.sigma_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.scaled_divisors_subset : ∀ {a b : ℕ},
+  0 < a → 0 < b → Finset.image (fun x => b * x) a.divisors ⊆ (a * b).divisors
+'ZTower.scaled_divisors_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.outside_mass : ∀ {a b : ℕ},
+  0 < a →
+    0 < b →
+      b.minFac * ZTower.total ((a * b).divisors \ Finset.image (fun x => b * x) a.divisors) ≤
+        b.primeFactors.card * ZTower.total (a * b).divisors
+'ZTower.outside_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.practical_prime_bound : ∀ {a b : ℕ},
+  0 < a →
+    Even a →
+      0 < b →
+        ZTower.QuasiPractical a →
+          ZTower.Zum (a * b) →
+            ¬ZTower.Half (a * b) →
+              b.minFac * (ZTower.total a.divisors - a + 2) ≤ b.primeFactors.card * (2 * ZTower.total a.divisors - a + 2)
+'ZTower.practical_prime_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.practical_prime_count : ∀ {a b : ℕ},
+  0 < a →
+    Even a →
+      0 < b → ZTower.QuasiPractical a → ZTower.Zum (a * b) → ¬ZTower.Half (a * b) → b.minFac < 3 * b.primeFactors.card
+'ZTower.practical_prime_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZTower.weight_le : ∀ (m : ℕ), ZTower.weight m ≤ ZTower.total m.divisors
+'ZTower.weight_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.large_prime : ∀ {m p : ℕ},
+  0 < m →
+    Even m →
+      Nat.Prime p →
+        ¬p ∣ m →
+          ZTower.weight m < p →
+            ∀ (k : ℕ), (ZTower.Zum (m * p ^ k) ↔ ZTower.Zum m) ∧ (ZTower.Half (m * p ^ k) ↔ ZTower.Half m)
+'ZTower.large_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.base_test : ∀ {m : ℕ},
+  0 < m →
+    Even m →
+      ((∀ (p : ℕ), Nat.Prime p → ¬p ∣ m → ∀ (k : ℕ), ZTower.Zum (m * p ^ k) → ZTower.Half (m * p ^ k)) ↔
+        (ZTower.Zum m → ZTower.Half m) ∧
+          ∀ p ≤ ZTower.weight m,
+            Nat.Prime p → ¬p ∣ m → ∀ k < ZTower.states m p ^ 2, ZTower.Zum (m * p ^ k) → ZTower.Half (m * p ^ k))
+'ZTower.base_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.window_obstruction : ∀ {m p : ℕ},
+  0 < m →
+    Even m →
+      Nat.Prime p →
+        ¬p ∣ m →
+          Odd (ZTower.total m.divisors) →
+            ZTower.total m.divisors ≤ 3 * p - 3 →
+              ∀ (k : ℕ),
+                ZTower.Zum (m * p ^ k) ∧ ¬ZTower.Half (m * p ^ k) ↔
+                  Odd k ∧ ZTower.Diff m.divisors ↑p ∧ ZTower.Diff m.divisors 1 ∧ ¬ZTower.Diff m.properDivisors 1
+'ZTower.window_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.propagate : ∀ {m : ℕ},
+  0 < m →
+    Even m →
+      ZTower.Zum m →
+        ¬ZTower.Half m →
+          ∀ (B : ℕ), ∃ p, Nat.Prime p ∧ B < p ∧ ¬p ∣ m ∧ ∀ (k : ℕ), ZTower.Zum (m * p ^ k) ∧ ¬ZTower.Half (m * p ^ k)
+'ZTower.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.total_split : ∀ {s t : Finset ℕ}, t ⊆ s → ZTower.total (s \ t) + ZTower.total t = ZTower.total s
+'ZTower.total_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.diff_neg : ∀ {s : Finset ℕ} {z : ℤ}, ZTower.Diff s z → ZTower.Diff s (-z)
+'ZTower.diff_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.diff_bounds : ∀ {s : Finset ℕ} {z : ℤ}, ZTower.Diff s z → -↑(ZTower.total s) ≤ z ∧ z ≤ ↑(ZTower.total s)
+'ZTower.diff_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.diff_flip : ∀ {s : Finset ℕ} {z : ℤ}, ZTower.Diff s (-z) ↔ ZTower.Diff s z
+'ZTower.diff_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.diff_abs : ∀ {s : Finset ℕ} {z : ℤ}, ZTower.Diff s ↑z.natAbs ↔ ZTower.Diff s z
+'ZTower.diff_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ZTower.Holds : Bool → ℕ → ℕ → ℕ → Prop :=
+fun b m p k => ZTower.Diff (ZTower.layer b (m * p ^ k)) 0
+@ZTower.odd_tower : ∀ {m p : ℕ}, Even m → Nat.Prime p → ¬p ∣ m → Odd p
+'ZTower.odd_tower' depends on axioms: [propext, Quot.sound]
+@ZTower.short_exponent : ∀ {m p : ℕ},
+  0 < m →
+    Even m →
+      Nat.Prime p →
+        ¬p ∣ m →
+          ∀ {b : Bool} {k d : ℕ},
+            ZTower.Holds b m p k → 0 < d → ∃ i, ZTower.Holds b m p i ∧ i ≤ k ∧ i < ZTower.states m p * d ∧ i % d = k % d
+'ZTower.short_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.first_bound : ∀ {m p : ℕ},
+  0 < m →
+    Even m →
+      Nat.Prime p → ¬p ∣ m → ∀ {b : Bool} {k : ℕ}, ZTower.Holds b m p k → ∃ i < ZTower.states m p, ZTower.Holds b m p i
+'ZTower.first_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.return_walk : ∀ {m p : ℕ},
+  0 < m →
+    Even m →
+      Nat.Prime p →
+        ¬p ∣ m →
+          ∀ {k : ℕ}, ZTower.Zum (m * p ^ k) → ZTower.Walk ZTower.Edge (ZTower.start m p) (ZTower.start m p) (k + 1)
+'ZTower.return_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.prepend : ∀ {m p : ℕ},
+  0 < m →
+    Even m →
+      Nat.Prime p →
+        ¬p ∣ m → ∀ {k j : ℕ} {b : Bool}, ZTower.Zum (m * p ^ k) → ZTower.Holds b m p j → ZTower.Holds b m p (k + 1 + j)
+'ZTower.prepend' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.extend_by : ∀ {m p : ℕ},
+  0 < m →
+    Even m →
+      Nat.Prime p →
+        ¬p ∣ m →
+          ∀ {k j : ℕ} {b : Bool},
+            ZTower.Zum (m * p ^ k) → ZTower.Holds b m p j → ∀ (t : ℕ), ZTower.Holds b m p (j + (k + 1) * t)
+'ZTower.extend_by' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.residue_test : ∀ {m p : ℕ},
+  0 < m →
+    Even m →
+      Nat.Prime p →
+        ¬p ∣ m →
+          ∀ {k : ℕ},
+            ZTower.Zum (m * p ^ k) →
+              ∀ (b : Bool) (j : ℕ),
+                ZTower.Holds b m p j ↔
+                  ∃ i, ZTower.Holds b m p i ∧ i ≤ j ∧ i < ZTower.states m p * (k + 1) ∧ i % (k + 1) = j % (k + 1)
+'ZTower.residue_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.periodic_after : ∀ {m p : ℕ},
+  0 < m →
+    Even m →
+      Nat.Prime p →
+        ¬p ∣ m →
+          ∀ {k : ℕ},
+            ZTower.Zum (m * p ^ k) →
+              ∀ (b : Bool) {j : ℕ},
+                ZTower.states m p * (k + 1) ≤ j → (ZTower.Holds b m p (j + (k + 1)) ↔ ZTower.Holds b m p j)
+'ZTower.periodic_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.agree_after : ∀ {m p : ℕ},
+  0 < m →
+    Even m →
+      Nat.Prime p →
+        ¬p ∣ m →
+          ∀ {h k : ℕ},
+            ZTower.Half (m * p ^ h) →
+              ZTower.states m p * (h + 1) ≤ k → (ZTower.Zum (m * p ^ k) ↔ ZTower.Half (m * p ^ k))
+'ZTower.agree_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.tower_dichotomy : ∀ {m p : ℕ},
+  0 < m →
+    Even m →
+      Nat.Prime p →
+        ¬p ∣ m →
+          ((∃ h < ZTower.states m p, ZTower.Half (m * p ^ h)) ∧
+              ∀ k ≥ ZTower.states m p ^ 2, ZTower.Zum (m * p ^ k) ↔ ZTower.Half (m * p ^ k)) ∨
+            (∀ (h : ℕ), ¬ZTower.Half (m * p ^ h)) ∧
+              ∀ (k : ℕ),
+                ZTower.Zum (m * p ^ k) →
+                  ∀ (t : ℕ), ZTower.Zum (m * p ^ (k + (k + 1) * t)) ∧ ¬ZTower.Half (m * p ^ (k + (k + 1) * t))
+'ZTower.tower_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.tower_test : ∀ {m p : ℕ},
+  0 < m →
+    Even m →
+      Nat.Prime p →
+        ¬p ∣ m →
+          ((∀ (k : ℕ), ZTower.Zum (m * p ^ k) → ZTower.Half (m * p ^ k)) ↔
+            ∀ k < ZTower.states m p ^ 2, ZTower.Zum (m * p ^ k) → ZTower.Half (m * p ^ k))
+'ZTower.tower_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.diff_transfer : ∀ {n : ℕ} {z : ℤ}, 0 < n → Even n → ZTower.Diff n.properDivisors z → ZTower.Diff n.divisors z
+'ZTower.diff_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.half_zum : ∀ {n : ℕ}, 0 < n → Even n → ZTower.Half n → ZTower.Zum n
+'ZTower.half_zum' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ZTower.Walk : {α : Type} → (α → α → Prop) → α → α → ℕ → Prop :=
+fun {α} R a b n => Nat.rec (motive := fun x => α → Prop) (fun v => v = b) (fun x prev v => ∃ x, R v x ∧ prev x) n a
+@ZTower.walk_zero : ∀ {α : Type} {R : α → α → Prop} (a : α), ZTower.Walk R a a 0
+'ZTower.walk_zero' does not depend on any axioms
+@ZTower.walk_zero_iff : ∀ {α : Type} {R : α → α → Prop} {a b : α}, ZTower.Walk R a b 0 ↔ a = b
+'ZTower.walk_zero_iff' does not depend on any axioms
+@ZTower.walk_succ_iff : ∀ {α : Type} {R : α → α → Prop} {a b : α} {n : ℕ},
+  ZTower.Walk R a b (n + 1) ↔ ∃ x, R a x ∧ ZTower.Walk R x b n
+'ZTower.walk_succ_iff' does not depend on any axioms
+@ZTower.walk_append : ∀ {α : Type} {R : α → α → Prop} {a b c : α} {m n : ℕ},
+  ZTower.Walk R a b m → ZTower.Walk R b c n → ZTower.Walk R a c (m + n)
+'ZTower.walk_append' depends on axioms: [propext]
+@ZTower.walk_short : ∀ {α : Type} {R : α → α → Prop} {a b : α} {n d : ℕ} [inst : Fintype α],
+  ZTower.Walk R a b n → 0 < d → ∃ m, ZTower.Walk R a b m ∧ m ≤ n ∧ m < Fintype.card α * d ∧ m % d = n % d
+'ZTower.walk_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.repeat_pair : ∀ {m p : ℕ},
+  0 < m →
+    Even m →
+      Nat.Prime p →
+        ¬p ∣ m →
+          ∀ (b : Bool) (k : ℕ),
+            Odd k →
+              ZTower.Diff m.divisors ↑p → ZTower.Diff (ZTower.layer b m) 1 → ZTower.Diff (ZTower.layer b (m * p ^ k)) 0
+'ZTower.repeat_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.zum_window : ∀ {m p k : ℕ},
+  0 < m →
+    Even m →
+      Nat.Prime p →
+        Odd p →
+          ¬p ∣ m →
+            Odd (ZTower.total m.divisors) →
+              ZTower.total m.divisors ≤ 3 * p - 3 →
+                (ZTower.Zum (m * p ^ k) ↔ Odd k ∧ ZTower.Diff m.divisors ↑p ∧ ZTower.Diff m.divisors 1)
+'ZTower.zum_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.half_window : ∀ {m p k : ℕ},
+  0 < m →
+    Even m →
+      Nat.Prime p →
+        Odd p →
+          ¬p ∣ m →
+            Odd (ZTower.total m.divisors) →
+              ZTower.total m.divisors ≤ 3 * p - 3 →
+                (ZTower.Half (m * p ^ k) ↔ Odd k ∧ ZTower.Diff m.divisors ↑p ∧ ZTower.Diff m.properDivisors 1)
+'ZTower.half_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.total_factor : ∀ {m p : ℕ},
+  0 < m →
+    Nat.Prime p →
+      ¬p ∣ m →
+        ∀ (k : ℕ),
+          ZTower.total (m * p ^ (k + 1)).divisors = ZTower.total m.divisors + p * ZTower.total (m * p ^ k).divisors
+'ZTower.total_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZTower.tower_parity : ∀ {m p : ℕ},
+  0 < m →
+    Nat.Prime p →
+      Odd p → ¬p ∣ m → ∀ (k : ℕ), ZTower.total (m * p ^ k).divisors % 2 = ZTower.total m.divisors % 2 * ((k + 1) % 2)
+'ZTower.tower_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+$ lean -DwarningAsError=true --run Replay.lean ZTower.Basic ZTower.Walk ZTower.Blocks ZTower.Prefix ZTower.Signs ZTower.Transfer ZTower.Carries ZTower.Coreful ZTower.Delays ZTower.Primes ZTower.Window ZTower.Center ZTower.Defect ZTower.PrimeLimit ZTower.Spectrum ZTower.FiveSeven ZTower.Reduction ZTower.Checker ZTower
+ZTower.Basic : 9 constants
+ZTower.Walk : 9 constants
+ZTower.Blocks : 8 constants
+ZTower.Prefix : 18 constants
+ZTower.Signs : 7 constants
+ZTower.Transfer : 4 constants
+ZTower.Carries : 32 constants
+ZTower.Coreful : 54 constants
+ZTower.Delays : 33 constants
+ZTower.Primes : 13 constants
+ZTower.Window : 27 constants
+ZTower.Center : 18 constants
+ZTower.Defect : 10 constants
+ZTower.PrimeLimit : 15 constants
+ZTower.Spectrum : 16 constants
+ZTower.FiveSeven : 84 constants
+ZTower.Reduction : 13 constants
+ZTower.Checker : 27 constants
+ZTower : 0 constants
+Kernel replay passed for 397 constants
+ZTower.total_def  [propext, Quot.sound]
+ZTower.total.eq_1  [propext, Quot.sound]
+ZTower.layer.eq_1  [propext, Quot.sound, Classical.choice]
+ZTower.layer_def  [propext, Quot.sound, Classical.choice]
+ZTower.walk_zero_iff  []
+ZTower.walk_short  [propext, Quot.sound, Classical.choice]
+ZTower.walk_append  [propext]
+_private.ZTower.Walk.0.ZTower.split_walk  [Classical.choice, propext, Quot.sound]
+ZTower.walk_zero  []
+ZTower.walk_short._proof_1  [Classical.choice, propext, Quot.sound]
+_private.ZTower.Walk.0.ZTower.split_walk._proof_1  [propext, Quot.sound]
+ZTower.walk_succ_iff  []
+_private.ZTower.Blocks.0.ZTower.layer_mem  [propext, Quot.sound, Classical.choice]
+ZTower.layer_split  [propext, Quot.sound, Classical.choice]
+ZTower.layer_mem._proof_1  [propext, Quot.sound, Classical.choice]
+ZTower.blocks_total  [propext, Quot.sound, Classical.choice]
+ZTower.layer_mem._proof_2  [propext, Quot.sound, Classical.choice]
+ZTower.diff_step  [propext, Quot.sound, Classical.choice]
+ZTower.diff_blocks  [propext, Quot.sound, Classical.choice]
+ZTower.blocks_disjoint  [propext, Quot.sound, Classical.choice]
+ZTower.total_mono_sub  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Prefix.0.ZTower.oriented_partition._proof_2  [propext, Quot.sound, Classical.choice]
+ZTower.total_proper_add  [propext, Quot.sound, Classical.choice]
+ZTower.counter_bound_of_raises  [propext, Quot.sound, Classical.choice]
+ZTower.practical_divisor_bound  [propext, Quot.sound, Classical.choice]
+ZTower.QuasiPractical.raises._proof_1  [propext, Quot.sound, Classical.choice]
+ZTower.total_scale  [propext, Quot.sound, Classical.choice]
+ZTower.raises_mul  [propext, Quot.sound, Classical.choice]
+ZTower.practical_divisor_bound._proof_1  [propext, Quot.sound, Classical.choice]
+ZTower.total_proper_add._proof_1  [propext, Quot.sound, Classical.choice]
+ZTower.counter_bound_of_raises._proof_1  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Prefix.0.ZTower.proper_scale_subset  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Prefix.0.ZTower.oriented_partition  [propext, Quot.sound, Classical.choice]
+ZTower.QuasiPractical.raises  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Prefix.0.ZTower.oriented_partition._proof_1  [propext, Quot.sound, Classical.choice]
+ZTower.counter_bound_of_raises._proof_2  [propext, Quot.sound, Classical.choice]
+ZTower.diff_abs  [propext, Quot.sound, Classical.choice]
+ZTower.diff_bounds  [propext, Quot.sound, Classical.choice]
+ZTower.total_split  [propext, Quot.sound, Classical.choice]
+ZTower.diff_neg._proof_1  [propext, Quot.sound, Classical.choice]
+ZTower.diff_flip  [propext, Quot.sound, Classical.choice]
+ZTower.diff_bounds._proof_1  [propext, Quot.sound, Classical.choice]
+ZTower.diff_neg  [propext, Quot.sound, Classical.choice]
+ZTower.diff_transfer  [propext, Quot.sound, Classical.choice]
+ZTower.half_zum  [propext, Quot.sound, Classical.choice]
+ZTower.diff_transfer._proof_1  [propext, Quot.sound, Classical.choice]
+ZTower.diff_transfer._proof_2  [propext, Quot.sound, Classical.choice]
+ZTower.value.eq_1  [propext, Quot.sound, Classical.choice]
+ZTower.state_bound._proof_1  [propext, Quot.sound, Classical.choice]
+ZTower.state_bound  [propext, Quot.sound, Classical.choice]
+ZTower.carry_walk._proof_2  [propext]
+_private.ZTower.Carries.0.ZTower.carry_dvd  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Carries.0.ZTower.carry_bound._proof_2  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Carries.0.ZTower.carry_bound._proof_3  [propext, Quot.sound, Classical.choice]
+ZTower.weight_pos._proof_1  [propext, Quot.sound]
+ZTower.start.eq_1  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Carries.0.ZTower.next_carry._proof_3  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Carries.0.ZTower.next_carry._proof_2  [propext, Quot.sound, Classical.choice]
+ZTower.start._proof_1  [propext, Quot.sound, Classical.choice]
+ZTower.balance_walk  [propext, Quot.sound, Classical.choice]
+ZTower.scale_pos  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Carries.0.ZTower.next_carry  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Carries.0.ZTower.carry_dvd._proof_2  [propext, Quot.sound, Classical.choice]
+ZTower.folded_step  [propext, Quot.sound, Classical.choice]
+ZTower.one_state  [propext, Quot.sound, Classical.choice]
+ZTower.scale_weight  [propext, Quot.sound, Classical.choice]
+ZTower.one_state._proof_1  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Carries.0.ZTower.scale_diff  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Carries.0.ZTower.carry_bound  [propext, Quot.sound, Classical.choice]
+ZTower.carry_walk  [propext, Quot.sound, Classical.choice]
+ZTower.weight_pos  [propext, Quot.sound, Classical.choice]
+ZTower.value_start  [propext, Quot.sound, Classical.choice]
+ZTower.Coreful.odd_exclusion  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Coreful.0.ZTower.Coreful.decomposition  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Coreful.0.ZTower.Coreful.split_scaled  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Coreful.0.ZTower.Coreful.quotient_pos  [propext, Quot.sound, Classical.choice]
+ZTower.Coreful.full_only._proof_4  [propext, Quot.sound, Classical.choice]
+ZTower.Coreful.full_only  [propext, Quot.sound, Classical.choice]
+ZTower.Coreful.full_only._proof_1  [propext, Quot.sound]
+ZTower.Coreful.clark_iff  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Coreful.0.ZTower.Coreful.scaled  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Coreful.0.ZTower.Coreful.split_scaled._proof_2  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Coreful.0.ZTower.Coreful.split_scaled._proof_3  [propext, Quot.sound, Classical.choice]
+ZTower.Coreful.refutation  [propext, Quot.sound, Classical.choice]
+ZTower.Coreful.proper_only._proof_1  [propext, Quot.sound]
+_private.ZTower.Coreful.0.ZTower.Coreful.quotient_99225  [propext, Quot.sound, Classical.choice]
+ZTower.Coreful.proper_only._proof_4  [propext, Quot.sound, Classical.choice]
+ZTower.Coreful.even_unbounded._proof_1  [propext, Quot.sound]
+ZTower.Coreful.scaled._proof_1  [propext, Quot.sound, Classical.choice]
+ZTower.Coreful.even_unbounded._proof_4  [propext, Quot.sound]
+ZTower.Coreful.quotient.eq_1  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Coreful.0.ZTower.Coreful.fresh_quotient  [propext, Quot.sound, Classical.choice]
+ZTower.Coreful.H.eq_1  [propext, Quot.sound, Classical.choice]
+ZTower.Coreful.proper_iff._proof_1  [propext, Quot.sound, Classical.choice]
+ZTower.Coreful.proper_iff  [propext, Quot.sound, Classical.choice]
+ZTower.Coreful.Z.eq_1  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Coreful.0.ZTower.Coreful.split_scaled._proof_1  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Coreful.0.ZTower.Coreful.split_scaled._proof_4  [propext, Quot.sound, Classical.choice]
+ZTower.Coreful.even_unbounded  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Coreful.0.ZTower.Coreful.rad_pos  [propext, Quot.sound, Classical.choice]
+ZTower.Coreful.full_only._proof_2  [propext, Quot.sound]
+ZTower.Coreful.full_only._proof_3  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Coreful.0.ZTower.Coreful.support  [propext, Quot.sound, Classical.choice]
+ZTower.Coreful.full_iff  [propext, Quot.sound, Classical.choice]
+ZTower.Coreful.even_unbounded._proof_3  [propext, Quot.sound]
+ZTower.Coreful.scaled._proof_2  [propext, Quot.sound, Classical.choice]
+ZTower.Coreful.even_unbounded._proof_2  [propext, Quot.sound]
+_private.ZTower.Coreful.0.ZTower.Coreful.split_scaled._proof_5  [propext, Quot.sound, Classical.choice]
+ZTower.Coreful.proper_only._proof_2  [propext, Quot.sound]
+ZTower.Coreful.proper_only._proof_3  [propext, Quot.sound, Classical.choice]
+ZTower.Coreful.odd_exclusion._proof_1  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Coreful.0.ZTower.Coreful.quotient_3375  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Coreful.0.ZTower.Coreful.right_inverse  [propext, Quot.sound, Classical.choice]
+ZTower.Coreful.fresh_prime  [propext, Quot.sound, Classical.choice]
+ZTower.Coreful.even_examples  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Coreful.0.ZTower.Coreful.no_two  [propext, Quot.sound, Classical.choice]
+ZTower.Coreful.full_iff._proof_1  [propext, Quot.sound, Classical.choice]
+ZTower.Coreful.proper_only  [propext, Quot.sound, Classical.choice]
+ZTower.Coreful.quotient_even  [propext, Quot.sound, Classical.choice]
+ZTower.delay_unbounded._proof_2  [propext, Quot.sound]
+ZTower.delay_unbounded._proof_3  [propext, Quot.sound]
+ZTower.delay_unbounded._proof_1  [propext, Quot.sound]
+ZTower.delay_family._proof_8  [propext, Quot.sound, Classical.choice]
+ZTower.delay_family._proof_9  [propext, Quot.sound, Classical.choice]
+ZTower.delay_family._proof_10  [propext, Quot.sound, Classical.choice]
+ZTower.delay_family._proof_13  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Delays.0.ZTower.ternary_sigma._proof_1  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Delays.0.ZTower.ternary_cover._proof_1  [propext, Quot.sound]
+ZTower.delay_unbounded  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Delays.0.ZTower.ternary_diff._proof_2  [propext, Quot.sound, Classical.choice]
+ZTower.delay_family._proof_2  [propext, Quot.sound]
+ZTower.delay_family._proof_3  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Delays.0.ZTower.ternary_diff  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Delays.0.ZTower.ternary_diff._proof_1  [propext, Quot.sound, Classical.choice]
+ZTower.delay_family  [propext, Quot.sound, Classical.choice]
+ZTower.delay_family._proof_1  [propext, Quot.sound]
+ZTower.delay_family._proof_4  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Delays.0.ZTower.ternary_sum  [propext, Quot.sound, Classical.choice]
+ZTower.delay_family._proof_5  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Delays.0.ZTower.ternary_sigma._proof_2  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Delays.0.ZTower.ternary_cover  [propext, Quot.sound, Classical.choice]
+ZTower.delay_family._proof_7  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Delays.0.ZTower.two_digit._proof_1  [propext, Quot.sound]
+ZTower.delay_family._proof_12  [propext, Quot.sound, Classical.choice]
+ZTower.delay_family._proof_11  [propext, Quot.sound, Classical.choice]
+ZTower.delay_family._proof_14  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Delays.0.ZTower.ternary_cover._proof_2  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Delays.0.ZTower.ternary_cover._proof_3  [propext, Quot.sound, Classical.choice]
+ZTower.delay_family._proof_6  [propext, Quot.sound, Classical.choice]
+ZTower.delay_family._proof_15  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Delays.0.ZTower.two_digit  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Delays.0.ZTower.ternary_sigma  [propext, Quot.sound, Classical.choice]
+ZTower.practical_prime_count  [propext, Quot.sound, Classical.choice]
+ZTower.practical_prime_bound  [propext, Quot.sound, Classical.choice]
+ZTower.QuasiPractical.sigma_lower._proof_1  [propext, Quot.sound]
+ZTower.QuasiPractical.sigma_lower._proof_4  [propext, Quot.sound, Classical.choice]
+ZTower.QuasiPractical.sigma_lower  [propext, Quot.sound, Classical.choice]
+ZTower.QuasiPractical.sigma_lower._proof_5  [propext, Quot.sound, Classical.choice]
+ZTower.scaled_divisors_subset  [propext, Quot.sound, Classical.choice]
+ZTower.practical_prime_bound._proof_1  [propext, Quot.sound, Classical.choice]
+ZTower.QuasiPractical.sigma_lower._proof_2  [propext, Quot.sound]
+ZTower.QuasiPractical.sigma_lower._proof_3  [propext, Quot.sound, Classical.choice]
+ZTower.outside_mass  [propext, Classical.choice, Quot.sound]
+_private.ZTower.Primes.0.ZTower.outside_prime  [propext, Quot.sound, Classical.choice]
+ZTower.practical_prime_count._proof_1  [propext, Quot.sound, Classical.choice]
+ZTower.repeat_pair._proof_2  [propext, Quot.sound]
+_private.ZTower.Window.0.ZTower.layer_window._proof_3  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Window.0.ZTower.layer_window._proof_2  [propext, Quot.sound, Classical.choice]
+ZTower.tower_parity  [propext, Quot.sound, Classical.choice]
+ZTower.repeat_pair._proof_1  [propext, Quot.sound]
+_private.ZTower.Window.0.ZTower.layer_window._proof_1  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Window.0.ZTower.layer_window._proof_4  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Window.0.ZTower.terminal._proof_2  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Window.0.ZTower.terminal._proof_3  [propext, Quot.sound, Classical.choice]
+ZTower.tower_parity._proof_1  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Window.0.ZTower.carry_parity._proof_2  [propext, Quot.sound, Classical.choice]
+ZTower.zum_window  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Window.0.ZTower.layer_transfer  [propext, Quot.sound, Classical.choice]
+ZTower.repeat_pair  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Window.0.ZTower.layer_window  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Window.0.ZTower.small_carry  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Window.0.ZTower.small_carry._proof_1  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Window.0.ZTower.layer_window._proof_5  [propext, Quot.sound, Classical.choice]
+ZTower.total_factor  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Window.0.ZTower.carry_parity  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Window.0.ZTower.carry_parity._proof_1  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Window.0.ZTower.terminal._proof_1  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Window.0.ZTower.terminal  [propext, Quot.sound, Classical.choice]
+ZTower.tower_parity._proof_2  [propext, Quot.sound, Classical.choice]
+ZTower.half_window  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Window.0.ZTower.small_carry._proof_2  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Window.0.ZTower.small_carry._proof_3  [propext, Quot.sound, Classical.choice]
+ZTower.single_hole._proof_6  [propext, Quot.sound, Classical.choice]
+ZTower.interval_criterion._proof_2  [propext, Quot.sound, Classical.choice]
+ZTower.interval_criterion._proof_3  [propext, Quot.sound, Classical.choice]
+ZTower.interval_criterion._proof_6  [propext, Quot.sound, Classical.choice]
+ZTower.single_hole._proof_2  [propext, Quot.sound, Classical.choice]
+ZTower.single_hole._proof_3  [propext, Quot.sound, Classical.choice]
+ZTower.single_hole  [propext, Quot.sound, Classical.choice]
+ZTower.single_hole._proof_5  [propext, Quot.sound, Classical.choice]
+ZTower.single_hole._proof_1  [propext, Quot.sound, Classical.choice]
+ZTower.single_hole._proof_4  [propext, Quot.sound, Classical.choice]
+ZTower.central_criterion._proof_1  [propext, Quot.sound, Classical.choice]
+ZTower.central_criterion  [propext, Quot.sound, Classical.choice]
+ZTower.interval_criterion._proof_7  [propext, Quot.sound, Classical.choice]
+ZTower.interval_criterion  [propext, Quot.sound, Classical.choice]
+ZTower.interval_criterion._proof_5  [propext, Quot.sound, Classical.choice]
+ZTower.interval_criterion._proof_1  [propext, Quot.sound, Classical.choice]
+ZTower.interval_criterion._proof_4  [propext, Quot.sound, Classical.choice]
+ZTower.defect_raises_bound  [propext, Quot.sound, Classical.choice]
+ZTower.window_defect_bound  [propext, Quot.sound, Classical.choice]
+ZTower.defect_raises_bound._proof_2  [propext, Quot.sound, Classical.choice]
+ZTower.practical_defect_bound  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Defect.0.ZTower.oriented_excess._proof_1  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Defect.0.ZTower.oriented_excess._proof_2  [propext, Quot.sound, Classical.choice]
+ZTower.defect_raises_bound._proof_1  [propext, Quot.sound, Classical.choice]
+ZTower.practical_defect_bound._proof_1  [propext, Quot.sound, Classical.choice]
+_private.ZTower.Defect.0.ZTower.oriented_excess  [propext, Quot.sound, Classical.choice]
+ZTower.tower_defect_bound  [propext, Quot.sound, Classical.choice]
+ZTower.sigma_square_bound._proof_2  [propext, Classical.choice, Quot.sound]
+ZTower.sigma_square_bound._proof_3  [propext, Classical.choice, Quot.sound]
+_private.ZTower.PrimeLimit.0.ZTower.sigma_power_step  [propext, Quot.sound, Classical.choice]
+ZTower.practical_prime_limit._proof_1  [propext, Classical.choice, Quot.sound]
+ZTower.practical_prime_limit._proof_4  [propext, Quot.sound, Classical.choice]
+ZTower.practical_prime_limit._proof_2  [propext, Classical.choice, Quot.sound]
+ZTower.practical_prime_limit._proof_3  [propext, Classical.choice, Quot.sound]
+_private.ZTower.PrimeLimit.0.ZTower.sigma_square_step._proof_2  [propext, Quot.sound, Classical.choice]
+_private.ZTower.PrimeLimit.0.ZTower.sigma_square_step._proof_1  [propext, Quot.sound]
+ZTower.practical_prime_limit._proof_5  [propext, Classical.choice, Quot.sound]
+ZTower.sigma_square_bound  [propext, Quot.sound, Classical.choice]
+_private.ZTower.PrimeLimit.0.ZTower.sigma_square_step  [propext, Quot.sound, Classical.choice]
+_private.ZTower.PrimeLimit.0.ZTower.sigma_power_step._proof_1  [propext, Quot.sound, Classical.choice]
+ZTower.practical_prime_limit  [propext, Quot.sound, Classical.choice]
+ZTower.sigma_square_bound._proof_1  [propext, Classical.choice, Quot.sound]
+ZTower.return_walk  [propext, Quot.sound, Classical.choice]
+ZTower.tower_test  [propext, Quot.sound, Classical.choice]
+ZTower.short_exponent  [propext, Quot.sound, Classical.choice]
+ZTower.first_bound  [propext, Quot.sound, Classical.choice]
+ZTower.agree_after._proof_2  [propext, Quot.sound, Classical.choice]
+ZTower.periodic_after._proof_1  [propext, Quot.sound, Classical.choice]
+ZTower.residue_test._proof_1  [propext, Quot.sound, Classical.choice]
+ZTower.extend_by  [propext, Quot.sound, Classical.choice]
+ZTower.tower_dichotomy  [propext, Quot.sound, Classical.choice]
+ZTower.prepend  [propext, Quot.sound, Classical.choice]
+ZTower.agree_after  [propext, Quot.sound, Classical.choice]
+ZTower.odd_tower  [propext, Quot.sound]
+ZTower.periodic_after  [propext, Quot.sound, Classical.choice]
+ZTower.agree_after._proof_1  [propext, Quot.sound, Classical.choice]
+ZTower.residue_test  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.Good.step._proof_11  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.Good.step._proof_14  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.Good.step._proof_16  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.Good.step._proof_20  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.Good.step._proof_12  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.Good.proper  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.Good.step._proof_15  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.Good.size  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.odd_diff  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.extend_coins  [propext, Quot.sound, Classical.choice]
+ZTower.FiveSeven.raises_iff._proof_5  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.near_center  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.near_center._proof_1  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.extend_coins._proof_1  [propext, Quot.sound]
+ZTower.FiveSeven.raises_iff  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.Good.step._proof_17  [propext, Quot.sound, Classical.choice]
+ZTower.FiveSeven.tower  [propext, Quot.sound, Classical.choice]
+ZTower.FiveSeven.missing_prime._proof_1  [propext, Quot.sound]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.add_coin._proof_4  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.add_coin._proof_1  [propext, Quot.sound, Classical.choice]
+ZTower.FiveSeven.counter_bound._proof_2  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.Good.step._proof_5  [propext, Quot.sound, Classical.choice]
+ZTower.FiveSeven.counter_bound  [propext, Quot.sound, Classical.choice]
+ZTower.FiveSeven.counter_bound._proof_1  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.add_coin._proof_2  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.add_coin._proof_3  [propext, Quot.sound, Classical.choice]
+ZTower.FiveSeven.tower._proof_5  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.seventy  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.Good.step._proof_3  [Classical.choice, propext, Quot.sound]
+ZTower.FiveSeven.tower._proof_4  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.Good.step._proof_2  [propext, Quot.sound, Classical.choice]
+ZTower.FiveSeven.tower._proof_1  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.Good.ev  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.Good.no4  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.Good.abundant  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.Good.step._proof_7  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.small._proof_2  [propext, Quot.sound]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.Good.step._proof_22  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.small._proof_3  [propext, Quot.sound]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.odd_diff._proof_1  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.odd_diff._proof_2  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.odd_diff._proof_3  [propext, Quot.sound]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.Good.step._proof_21  [propext, Quot.sound, Classical.choice]
+ZTower.FiveSeven.odd_sum  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.Good.step._proof_1  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.Good.step._proof_19  [propext, Quot.sound, Classical.choice]
+ZTower.FiveSeven.small._proof_1  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.Good.step  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.Good.full  [propext, Quot.sound, Classical.choice]
+ZTower.FiveSeven.tower._proof_2  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.Good.step._proof_4  [Classical.choice, propext, Quot.sound]
+ZTower.FiveSeven.tower._proof_3  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.add_coin  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.good  [propext, Quot.sound, Classical.choice]
+ZTower.FiveSeven.odd_sum._proof_2  [propext, Quot.sound]
+ZTower.FiveSeven.odd_sum._proof_3  [Classical.choice, propext, Quot.sound]
+ZTower.FiveSeven.missing_prime._proof_2  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.Good.step._proof_6  [propext, Quot.sound, Classical.choice]
+ZTower.FiveSeven.raises_iff._proof_4  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.small  [propext, Quot.sound, Classical.choice]
+ZTower.FiveSeven.raises_iff._proof_1  [propext, Quot.sound, Classical.choice]
+ZTower.FiveSeven.raises_iff._proof_2  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.Good.step._proof_13  [propext, Quot.sound, Classical.choice]
+ZTower.FiveSeven.raises_iff._proof_3  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.Good.step._proof_10  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.extend_coins._proof_2  [propext, Quot.sound]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.near_center._proof_2  [propext, Quot.sound]
+ZTower.FiveSeven.missing_prime  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.Good.step._proof_8  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.Good.step._proof_9  [propext, Quot.sound, Classical.choice]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.Good.no3  [propext, Quot.sound, Classical.choice]
+ZTower.FiveSeven.odd_sum._proof_1  [propext, Quot.sound]
+_private.ZTower.FiveSeven.0.ZTower.FiveSeven.Good.step._proof_18  [propext, Quot.sound, Classical.choice]
+ZTower.FiveSeven.spectrum  [propext, Quot.sound, Classical.choice]
+ZTower.Holds.eq_1  [propext, Quot.sound, Classical.choice]
+ZTower.base_test._proof_1  [propext, Quot.sound]
+ZTower.propagate._proof_1  [propext, Quot.sound, Classical.choice]
+ZTower.large_prime._proof_1  [propext, Quot.sound, Classical.choice]
+ZTower.large_prime  [propext, Quot.sound, Classical.choice]
+ZTower.weight_le  [propext, Quot.sound, Classical.choice]
+ZTower.base_test  [propext, Quot.sound, Classical.choice]
+ZTower.propagate  [propext, Quot.sound, Classical.choice]
+ZTower.propagate._proof_2  [propext, Quot.sound, Classical.choice]
+ZTower.propagate._proof_3  [propext, Quot.sound, Classical.choice]
+ZTower.window_obstruction  [propext, Quot.sound, Classical.choice]
+ZTower.mem_excesses  [propext, Quot.sound, Classical.choice]
+ZTower.accepting_spec._proof_1  [propext, Quot.sound, Classical.choice]
+ZTower.accepting_spec._proof_4  [propext]
+ZTower.Diff.eq_1  [propext, Quot.sound]
+ZTower.checkPrime_correct._proof_2  [propext, Quot.sound]
+ZTower.checkPrime_correct  [propext, Quot.sound, Classical.choice]
+ZTower.checkBase_correct._proof_1  [propext, Quot.sound, Classical.choice]
+ZTower.checkBase_correct._proof_4  [propext]
+ZTower.checkBase_correct  [propext, Quot.sound, Classical.choice]
+ZTower.accepting_spec._proof_2  [propext, Quot.sound]
+ZTower.accepting_spec._proof_3  [propext, Quot.sound]
+ZTower.checkBase_correct._proof_2  [propext, Quot.sound]
+ZTower.checkBase_correct._proof_3  [propext, Quot.sound]
+ZTower.excesses.eq_1  [propext, Quot.sound, Classical.choice]
+ZTower.checkPrime_correct._proof_1  [propext, Quot.sound]
+ZTower.mem_excesses._proof_1  [propext, Quot.sound, Classical.choice]
+ZTower.accepting_spec  [propext, Quot.sound, Classical.choice]
+ZTower.mem_excesses._proof_2  [propext, Quot.sound, Classical.choice]
+ZTower.checkBase.eq_1  [propext, Quot.sound, Classical.choice]
+ZTower.Edge.eq_1  [propext, Quot.sound, Classical.choice]
+ZTower.back.eq_1  [propext, Quot.sound, Classical.choice]
+ZTower.checkPrime.eq_1  [propext, Quot.sound, Classical.choice]
+Axiom audit passed for 397 constants including 356 theorem constants
+exit 0
+PASS
